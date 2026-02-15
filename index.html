@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>elaya- Men's Dress Shop</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            width: 200px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        button {
+            background: black;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #444;
+        }
+
+        #cart {
+            text-align: center;
+            padding: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>👕 elaya - Premium Men's Wear</h1>
+</header>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/200x250">
+        <h3>Casual Shirt</h3>
+        <p>₹999</p>
+        <button onclick="addToCart(999)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/200x250">
+        <h3>Denim Jacket</h3>
+        <p>₹1999</p>
+        <button onclick="addToCart(1999)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/200x250">
+        <h3>Formal Pant</h3>
+        <p>₹1499</p>
+        <button onclick="addToCart(1499)">Add to Cart</button>
+    </div>
+
+</div>
+
+<div id="cart">
+    🛒 Total Cart Value: ₹<span id="total">0</span>
+</div>
+
+<script>
+    let total = 0;
+
+    function addToCart(price) {
+        total += price;
+        document.getElementById("total").innerText = total;
+        alert("Item added to cart!");
+    }
+</script>
+
+</body>
+</html>
